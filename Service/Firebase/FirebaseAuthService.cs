@@ -19,10 +19,10 @@ namespace KasatotFireBase.Service.Firebase
 			var config = new FirebaseAuthConfig()
 			{
 				//current_key from google-services.json
-				ApiKey = "",
+				ApiKey = "AIzaSyDBalMbUlvkpbcFUhdf99md6V6U6Ny7bRY",
 
 				//project_id from google-services.json + ".firebaseapp.com"
-				AuthDomain = "",
+				AuthDomain = "mattansproj.firebaseapp.com",
 				Providers = new FirebaseAuthProvider[]
 					{
 						new EmailProvider()

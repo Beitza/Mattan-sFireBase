@@ -7,6 +7,10 @@
 
     <Grid>
         <VerticalStackLayout>
+            <Label
+                FontSize="20"
+                Marginn="0,20,0,20"
+                Text="Sign In" />
 
             <!--  Email Entry  -->
             <Border
@@ -45,6 +49,13 @@
                 FontSize="18"
                 HeightRequest="50"
                 Text="SignIn" />
+            <!--  Navigate to Sign up Button  -->
+            <Button
+                Command="{Binding NavigateToSignUpCommand}"
+                CornerRadius="8"
+                FontSize="18"
+                HeightRequest="50"
+                Text="To SignUp" />
 
             <Label
                 Margin="20"

@@ -51,5 +51,9 @@ namespace KasatotFireBase.ViewModels
                 //await Shell.Current.DisplayAlert("SignIn",ex.Message, "Cancel");
             }        
         }
+        private void NavigateToSignUpCommand()  
+        {
+            Application.Current!.Windows[0].Page = new SignUpView;
+        }
     }
 }
